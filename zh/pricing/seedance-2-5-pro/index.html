@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seedance 2.5 Pro Video API — API 价格与月度账单计算器（含源头折算对比）</title>
+  <meta name="description" content="Seedance 2.5 Pro Video API API 价格与月度账单计算器（含源头折算对比） (1080p Video · Auto-Refund on Timeout).">
+  <link rel="alternate" hreflang="en" href="../../../pricing/seedance-2-5-pro/">
+  <link rel="alternate" hreflang="zh-CN" href="../../../zh/pricing/seedance-2-5-pro/">
+  <link rel="alternate" hreflang="ja" href="../../../ja/pricing/seedance-2-5-pro/">
+  <link rel="alternate" hreflang="es" href="../../../es/pricing/seedance-2-5-pro/">
+  <link rel="alternate" hreflang="pt" href="../../../pt/pricing/seedance-2-5-pro/">
+  <link rel="alternate" hreflang="ar" href="../../../ar/pricing/seedance-2-5-pro/">
+  <link rel="alternate" hreflang="x-default" href="../../../pricing/seedance-2-5-pro/">
+  <link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="../../">📊 ModelCostMatrix <span class="badge">1080p Video · Auto-Refund on Timeout</span></a>
+  <div class="nav-links">
+    <a href="../../">全部模型算账目录</a>
+    <div class="lang-pills"><a class="lang-pill" href="../../../pricing/seedance-2-5-pro/">English</a><a class="lang-pill active" href="../../../zh/pricing/seedance-2-5-pro/">中文</a><a class="lang-pill" href="../../../ja/pricing/seedance-2-5-pro/">日本語</a><a class="lang-pill" href="../../../es/pricing/seedance-2-5-pro/">Español</a><a class="lang-pill" href="../../../pt/pricing/seedance-2-5-pro/">Português</a><a class="lang-pill" href="../../../ar/pricing/seedance-2-5-pro/">العربية</a></div>
+    <a class="cta-pill" href="https://ccssb.cc/connect?utm_source=gh-model-cost-pseo&utm_medium=nav_seedance-2-5-pro_zh" target="_blank" rel="noopener">🔥 0.08x 源头算力一键接入 →</a>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Seedance 2.5 Pro Video API — API 价格与月度账单计算器（含源头折算对比）</h1>
+  <p class="sub">CCSSB 43款 Vinted 视频源头池（上游失败/取消/超时自动退费） · Live API: <a href="https://ccssb.cc/api/pricing?utm_source=gh-model-cost-pseo" target="_blank" rel="noopener">ccssb.cc/api/pricing</a></p>
+  <div class="grid-2">
+    <div class="card">
+      
+      <label for="reqsDay">每日生成视频条数</label>
+      <input id="reqsDay" type="number" value="200" min="1" step="10">
+
+      <label for="fxRate">汇率折算参考（1 USD = ¥ CNY）</label>
+      <input id="fxRate" type="number" value="7.20" min="5.5" max="8.5" step="0.05">
+    </div>
+    <div>
+      <div class="card">
+        <div class="stat-row">
+          <div class="stat">
+            <div class="k">官方直连月账单 (USD)</div>
+            <div class="v" id="offUsd">$0.00</div>
+            <div class="sub-v" id="offCnySub">≈ ¥0 CNY</div>
+          </div>
+          <div class="stat highlight">
+            <div class="k">CCSSB 源头池实付 (CNY)</div>
+            <div class="v" id="ourCny">¥0.00</div>
+            <div class="sub-v" id="ourUsdSub">≈ $0.00 USD</div>
+          </div>
+          <div class="stat highlight">
+            <div class="k">每月综合节省 (折算 USD)</div>
+            <div class="v" id="saveUsd">$0.00</div>
+            <div class="sub-v" id="savePctSub">-0%</div>
+          </div>
+        </div>
+        <div class="ad-card">
+          <strong>⚡ CCSSB 43款 Vinted 视频源头池（上游失败/取消/超时自动退费）</strong>
+          <pre id="codeBox"></pre>
+          <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;">
+            <a class="btn green" href="https://ccssb.cc/connect?utm_source=gh-model-cost-pseo&utm_medium=card_seedance-2-5-pro_zh" target="_blank" rel="noopener">一键接入中心（零改代码换 Base URL）→</a>
+            <a class="btn" href="https://ccssb.cc/pelican?utm_source=gh-model-cost-pseo&utm_medium=pelican_seedance-2-5-pro_zh" target="_blank" rel="noopener">Pelican 30分钟实时测智</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="footer-note">
+    <div><a href="../gpt-6-3-astra/">OpenAI GPT-6.3 Astra</a> · <a href="../gpt-6-2-sol/">OpenAI GPT-6.2 Sol</a> · <a href="../claude-sonnet-5-5/">Anthropic Claude Sonnet 5.5</a> · <a href="../gemini-helium/">Google Gemini Helium (Dec 2026 New)</a> · <a href="../mistral-5-flash-nano/">Mistral 5 Flash & Nano (Dec 2026 New)</a> · <a href="../seedance-2-5-pro/">Seedance 2.5 Pro Video API</a> · <a href="../wan-3-0-fast/">Wan 3.0 Fast Video API</a></div>
+  </footer>
+</main>
+<script>
+const M = {"slug": "seedance-2-5-pro", "api_id": "seedance-2.5-pro", "name": "Seedance 2.5 Pro Video API", "badge": "1080p Video · Auto-Refund on Timeout", "kind": "video", "has_cliff": false, "off_clip_usd": 0.55, "cny_clip": 1.15, "pool_note": "CCSSB 43款 Vinted 视频源头池（上游失败/取消/超时自动退费）"};
+function recalc() {
+  const fx = Math.max(5.0, Number(document.getElementById("fxRate").value || 7.2));
+  const rpd = Math.max(1, Number(document.getElementById("reqsDay").value || 1));
+  const monthly = rpd * 30;
+  let offUsd = 0, ourCny = 0;
+  if (M.kind === "llm") {
+    const p = Math.max(1, Number(document.getElementById("inTok").value || 1));
+    const o = Math.max(1, Number(document.getElementById("outTok").value || 1));
+    const cr = Number(document.getElementById("cacheRate").value || 0) / 100;
+    document.getElementById("cacheVal").textContent = Math.round(cr * 100) + "%";
+    const isLong = M.has_cliff && p > 272000;
+    document.getElementById("cliffBox").style.display = isLong ? "block" : "none";
+    const offT = isLong ? M.off_long : M.off_short;
+    const cnyT = isLong ? M.cny_long : M.cny_short;
+    const uncM = (p * (1 - cr) * monthly) / 1e6;
+    const cacM = (p * cr * monthly) / 1e6;
+    const outM = (o * monthly) / 1e6;
+    offUsd = uncM * offT[0] + cacM * offT[1] + outM * offT[2];
+    ourCny = uncM * cnyT[0] + cacM * cnyT[1] + outM * cnyT[2];
+  } else {
+    offUsd = monthly * M.off_clip_usd;
+    ourCny = monthly * M.cny_clip;
+  }
+  const ourUsd = ourCny / fx;
+  const saved = Math.max(0, offUsd - ourUsd);
+  const pct = offUsd > 0 ? ((saved / offUsd) * 100).toFixed(1) : "0.0";
+  document.getElementById("offUsd").textContent = "$" + offUsd.toFixed(2);
+  document.getElementById("offCnySub").textContent = "≈ ¥" + (offUsd * fx).toFixed(0) + " CNY";
+  document.getElementById("ourCny").textContent = "¥" + ourCny.toFixed(2);
+  document.getElementById("ourUsdSub").textContent = "≈ $" + ourUsd.toFixed(2) + " USD (@" + fx.toFixed(2) + ")";
+  document.getElementById("saveUsd").textContent = "$" + saved.toFixed(2);
+  document.getElementById("savePctSub").textContent = "-" + pct + "% vs Official";
+  document.getElementById("codeBox").textContent =
+`export OPENAI_BASE_URL="https://ccssb.cc/v1"
+export OPENAI_API_KEY="sk-your-ccssb-key"
+# Model: ${M.api_id} | CCSSB: ¥${ourCny.toFixed(2)} CNY (~$${ourUsd.toFixed(2)})/mo vs Official $${offUsd.toFixed(2)}/mo`;
+}
+document.querySelectorAll("input").forEach(el => el.addEventListener("input", recalc));
+recalc();
+</script>
+</body>
+</html>

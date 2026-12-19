@@ -1,0 +1,10 @@
+# ModelCostMatrix — 6-Language LLM & Video API Pricing pSEO Suite
+> Zero-login token & video clip cost calculators across 6 languages (EN, ZH, JA, ES, PT, AR) with 272,000-token context cliff detection and transparent USD vs CNY upstream pool benchmarks.
+
+- [OpenAI GPT-6.3 Astra Pricing Calculator](/pricing/gpt-6-3-astra/): 0.08x Dedicated Pool · 272k Cliff — GPT-6.3AStra专属分组 (×0.08, 1额度=¥1 CNY)
+- [OpenAI GPT-6.2 Sol Pricing Calculator](/pricing/gpt-6-2-sol/): 0.17x Pure Pro · 272k Cliff — GPT纯pro订阅 (×0.17, 1额度=¥1 CNY)
+- [Anthropic Claude Sonnet 5.5 Pricing Calculator](/pricing/claude-sonnet-5-5/): Full-Blooded Claude Max — Claude Max 稳定组 (支持 Claude Code / Cursor)
+- [Google Gemini Helium (Dec 2026 New) Pricing Calculator](/pricing/gemini-helium/): New Launch · 1M Context — 对比 CCSSB Gemini 稳定组 & 0.08x GPT-6.3 Astra 源头池
+- [Mistral 5 Flash & Nano (Dec 2026 New) Pricing Calculator](/pricing/mistral-5-flash-nano/): High-Speed 1M Context — 高智商重推理可随时无缝切 GPT-6.2 Sol (0.17x) / GPT-6.3 Astra (0.08x)
+- [Seedance 2.5 Pro Video API Pricing Calculator](/pricing/seedance-2-5-pro/): 1080p Video · Auto-Refund on Timeout — CCSSB 43款 Vinted 视频源头池（上游失败/取消/超时自动退费）
+- [Wan 3.0 Fast Video API Pricing Calculator](/pricing/wan-3-0-fast/): Fast Video · Auto-Refund on Timeout — CCSSB 43款 Vinted 视频源头池（上游失败/取消/超时自动退费）
